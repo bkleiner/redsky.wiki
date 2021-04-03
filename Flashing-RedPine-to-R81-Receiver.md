@@ -33,10 +33,11 @@ If all connections are correct, upload should take a matter of seconds. If an un
 
 You may encounter the error;
 
-"Programming Started 
-Error: stm32x device protected
-Error: failed erasing sectors 0 to 4
-embedded:startup.tcl:521: Error:  Programming Failed "
+`"Programming StartedError: stm32x device protected`
+
+`Error: failed erasing sectors 0 to 4`
+
+`embedded:startup.tcl:521: Error:  Programming Failed "`
 
 To unlock the MCU begin by downloading STM32-Link Utility https://www.st.com/en/development-tools/stsw-link004.html (you may need to sign-up with an email address to do so). Once downloaded and installed, connect the ST-link to the R81 receiver according to the wiring 
 pictures here https://github.com/bkleiner/redsky/blob/master/src/target/r81/mcu_side.jpg or in VSC (Explorer tree, >src, >target, >r81, mcu_side.jpg). 
