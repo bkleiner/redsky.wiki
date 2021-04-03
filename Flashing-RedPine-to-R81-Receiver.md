@@ -1,11 +1,12 @@
-**Requirements;**
+### **Requirements;**
 
 1. Visual Studio Code
 2. Redpine Source Code 
 3. St-Link
 4. Stm32-Link Utility *Depending on the receiver and whether it is locked
+***
 
-**Building Firmware**
+### **Building Firmware**
 Begin by downloading and installing Visual Studio Code (VSC); https://code.visualstudio.com/ 
 Once installed, open VSC and under extensions search for "PlatformIO IDE" and install package.
 ![Platform](https://user-images.githubusercontent.com/24621278/113493216-5a5e3380-94d5-11eb-9158-14c44b6a2265.png)
@@ -19,7 +20,10 @@ On the VSC screen, the bottom toolbar of VSC will contain various icons. Click o
 
 If an error is unlocking error is encountered head to “Unlocking” otherwise go to the “Uploading” step.
 
-**Unlocking**
+***
+### **Unlocking**
+
+
 You may encounter the error;
 
 "Programming Started 
@@ -41,7 +45,8 @@ change the protection level from 1 to 0 and then apply the changes.
 
 Disconnect from STM32 Link Utility and head on over to VSC to build the firmware.
 
-**Uploading**
+***
+### **Uploading**
 After a few moments, with the build being complete, if you haven't already done so, wire up the R81 receiver to the ST-link according to https://github.com/bkleiner/redsky/blob/master/src/target/r81/mcu_side.jpg or 
 in VSC (Explorer tree, >src, >target, >r81, mcu_side.jpg). Returning to the VSC toolbar at the bottom of the screen, click on the arrow (Upload). 
 ![upload](https://user-images.githubusercontent.com/24621278/113493213-592d0680-94d5-11eb-9ab7-fb9d6bcac14a.png)
