@@ -12,7 +12,11 @@ Once installed, open VSC and under extensions search for "PlatformIO IDE" and in
 
 Navigate to https://github.com/bkleiner/redsky/, download zip of source code. Unzip the archive in the location that you wish. Return to VSC, click” File--->Open folder” and navigate to the folder where the Redpine firmware was previously saved. 
 Ensure that the folder containing the platformio.ini file is selected.
+<a href="https://ibb.co/MgbyXtw"><img src="https://i.ibb.co/3Tw5Jj6/Folder.png" alt="Folder" border="0"></a>
+
 On the VSC screen, the bottom toolbar of VSC will contain various icons. Click on the tick icon (Build). VSC will now build the firmware. 
+<a href="https://ibb.co/z5sfm1x"><img src="https://i.ibb.co/Db4K1NW/build.png" alt="build" border="0"></a>
+
 If an error is unlocking error is encountered head to “Unlocking” otherwise go to the “Uploading” step.
 
 **Unlocking**
