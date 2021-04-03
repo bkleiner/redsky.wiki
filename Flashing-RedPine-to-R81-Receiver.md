@@ -8,7 +8,7 @@
 **Building Firmware**
 Begin by downloading and installing Visual Studio Code (VSC); https://code.visualstudio.com/ 
 Once installed, open VSC and under extensions search for "PlatformIO IDE" and install package.
-![](https://ibb.co/fQzk2jw)
+<a href="https://ibb.co/fQzk2jw"><img src="https://i.ibb.co/QX3Pfyw/Platform.png" alt="Platform" border="0"></a>
 
 Navigate to https://github.com/bkleiner/redsky/, download zip of source code. Unzip the archive in the location that you wish. Return to VSC, click” File--->Open folder” and navigate to the folder where the Redpine firmware was previously saved. 
 Ensure that the folder containing the platformio.ini file is selected.
