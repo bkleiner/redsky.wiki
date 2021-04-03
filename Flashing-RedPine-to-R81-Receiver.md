@@ -8,14 +8,14 @@
 **Building Firmware**
 Begin by downloading and installing Visual Studio Code (VSC); https://code.visualstudio.com/ 
 Once installed, open VSC and under extensions search for "PlatformIO IDE" and install package.
-<a href="https://ibb.co/fQzk2jw"><img src="https://i.ibb.co/QX3Pfyw/Platform.png" alt="Platform" border="0"></a>
+![Platform](https://user-images.githubusercontent.com/24621278/113493216-5a5e3380-94d5-11eb-9158-14c44b6a2265.png)
 
 Navigate to https://github.com/bkleiner/redsky/, download zip of source code. Unzip the archive in the location that you wish. Return to VSC, click” File--->Open folder” and navigate to the folder where the Redpine firmware was previously saved. 
 Ensure that the folder containing the platformio.ini file is selected.
-<a href="https://ibb.co/MgbyXtw"><img src="https://i.ibb.co/3Tw5Jj6/Folder.png" alt="Folder" border="0"></a>
+![Folder](https://user-images.githubusercontent.com/24621278/113493215-59c59d00-94d5-11eb-919d-b7f0460afc93.png)
 
 On the VSC screen, the bottom toolbar of VSC will contain various icons. Click on the tick icon (Build). VSC will now build the firmware. 
-<a href="https://ibb.co/z5sfm1x"><img src="https://i.ibb.co/Db4K1NW/build.png" alt="build" border="0"></a>
+![build](https://user-images.githubusercontent.com/24621278/113493214-59c59d00-94d5-11eb-94b6-eddc2c0e88f3.png)
 
 If an error is unlocking error is encountered head to “Unlocking” otherwise go to the “Uploading” step.
 
@@ -29,9 +29,21 @@ embedded:startup.tcl:521: Error:  Programming Failed "
 
 If so,  the MCU will require unlocking. Begin by downloading STM32-Link Utility https://www.st.com/en/development-tools/stsw-link004.html (you may need to sign-up to do so). Once downloaded and installed, connect the ST-link to the R81 receiver according to the wiring 
 pictures here https://github.com/bkleiner/redsky/blob/master/src/target/r81/mcu_side.jpg or in VSC (Explorer tree, >src, >target, >r81, mcu_side.jpg). 
-Once connected, open STM-Link Utility, click on “Target--->Connect” (or the grey plug icon). If connected correctly you will prompted with a warning that the MCU cannot be read to due protection write. Go to “Target--->Option Bytes”. Under “Read Out Protection” pull-down menu, 
-change the protection level from 1 to 0 and then apply the changes. Disconnect from STM32 Link Utility and head on over to VSC to build the firmware.
+Once connected, open STM-Link Utility, click on “Target--->Connect” (or the grey plug icon). 
+![connect](https://user-images.githubusercontent.com/24621278/113493474-6519c800-94d7-11eb-82b3-21d9df897271.png)
+![connect2](https://user-images.githubusercontent.com/24621278/113493473-6519c800-94d7-11eb-95ef-1bba24d158de.png)
+
+If connected correctly you will prompted with a warning that the MCU cannot be read to due protection write. Go to “Target--->Option Bytes”. 
+![option](https://user-images.githubusercontent.com/24621278/113493472-64813180-94d7-11eb-949a-66bf8bda6d28.png)
+Under “Read Out Protection” pull-down menu, 
+change the protection level from 1 to 0 and then apply the changes. 
+![protection](https://user-images.githubusercontent.com/24621278/113493471-63e89b00-94d7-11eb-86de-b8362f636bb6.png)
+
+Disconnect from STM32 Link Utility and head on over to VSC to build the firmware.
 
 **Uploading**
 After a few moments, with the build being complete, if you haven't already done so, wire up the R81 receiver to the ST-link according to https://github.com/bkleiner/redsky/blob/master/src/target/r81/mcu_side.jpg or 
-in VSC (Explorer tree, >src, >target, >r81, mcu_side.jpg). Returning to the VSC toolbar at the bottom of the screen, click on the arrow (Upload). If all connections are correct, upload should take a matter of seconds.
+in VSC (Explorer tree, >src, >target, >r81, mcu_side.jpg). Returning to the VSC toolbar at the bottom of the screen, click on the arrow (Upload). 
+![upload](https://user-images.githubusercontent.com/24621278/113493213-592d0680-94d5-11eb-9ab7-fb9d6bcac14a.png)
+
+If all connections are correct, upload should take a matter of seconds.
