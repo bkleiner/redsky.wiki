@@ -1,0 +1,8 @@
+ 1. download the .frk file that matches your receiver
+ 2. copy to the sd card from your radio (usually a folder called "Firmware")
+ 3. connect a servo plug or similar to the reciever power, ground and s-port and connect to s-port or jr bay pins in radio
+ (include picture or link to flashing article, Oscar Liang etc)
+ 4. turn on radio and enter system menu
+ 5. page over to find the Firmware folder and click on the .frk file you downloaded
+ 6. choose option "flash external module" and click enter, flash should complete without error
+ 7. turn off radio and remove reciever
