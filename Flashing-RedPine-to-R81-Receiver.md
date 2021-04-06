@@ -1,6 +1,6 @@
 ### **Requirements;**
 
-1. Visual Studio Code
+1. Visual Studio Code - Windows/Linux/Mac
 2. Redpine Source Code 
 3. St-Link
 4. Stm32-Link Utility *Depending on the receiver and whether it is locked
