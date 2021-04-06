@@ -1,3 +1,5 @@
+It can be easily flashed to suitable receivers via most radio transmitters and is reversible should it be required.
+
  1. download the .frk file that matches your receiver
  2. copy to the sd card from your radio (usually a folder called "Firmware")
  3. connect a servo plug or similar to the reciever power, ground and s-port and connect to s-port or jr bay pins in radio
